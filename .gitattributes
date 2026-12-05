@@ -1,0 +1,7 @@
+# Keep LF in the repo and on checkout: these files run inside Linux containers.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.woff2 binary

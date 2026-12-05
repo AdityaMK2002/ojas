@@ -1,0 +1,27 @@
+# Dev overrides: hot reload for both apps via bind-mounted source.
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+#
+# Polling is enabled because file-change events don't cross the Windows -> WSL2 bind mount.
+
+services:
+  server:
+    build:
+      target: dev
+    environment:
+      NODE_ENV: development
+      LOG_LEVEL: debug
+    volumes:
+      - ./apps/server/src:/app/src
+
+  client:
+    build:
+      target: dev
+    ports: !override
+      - "5173:5173"
+    environment:
+      API_PROXY_TARGET: http://server:4000
+      VITE_USE_POLLING: "true"
+    volumes:
+      - ./apps/client/src:/app/src
+    healthcheck:
+      disable: true
