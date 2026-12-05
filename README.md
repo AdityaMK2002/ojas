@@ -3,6 +3,18 @@
 Considered activewear, released in limited drops. A full-stack **MERN** (MongoDB, Express, React, Node) store built
 around correctness under load: no overselling, idempotent checkout and payments, and a fair waiting room for live drops.
 
+<p align="center">
+  <img src="docs/screenshots/home.jpg" alt="Ojas home page with a full-bleed studio hero" width="100%">
+</p>
+
+| Shop | Product |
+| --- | --- |
+| ![Women's shop with filters and sort](docs/screenshots/shop.jpg) | ![Product page with colour, size and live stock](docs/screenshots/product.jpg) |
+
+| Live drop with waiting room | Mobile |
+| --- | --- |
+| ![The Solstice drop with countdown and waiting room](docs/screenshots/drop.jpg) | <img src="docs/screenshots/home-mobile.jpg" alt="Mobile home page" width="260"> |
+
 ## Highlights
 
 - **Limited drops.** Timed collections with a fixed number of units. While a drop is live, shoppers join a Redis-backed
