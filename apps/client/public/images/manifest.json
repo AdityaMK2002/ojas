@@ -1,0 +1,400 @@
+{
+  "pools": {
+    "women-tops": [
+      {
+        "file": "women-tops/women-tops-01.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman in a tan fitted long-sleeve crop top and matching flared pants against a pale studio wall",
+        "credit": {
+          "photographer": "Marina Abrosimova",
+          "url": "https://unsplash.com/photos/THyTXk5QJtY"
+        }
+      },
+      {
+        "file": "women-tops/women-tops-02.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman in a sage green sports bra and matching leggings standing beside a large window",
+        "credit": {
+          "photographer": "Alireza Skndari",
+          "url": "https://unsplash.com/photos/xsuPqW8LePc"
+        }
+      },
+      {
+        "file": "women-tops/women-tops-03.jpg",
+        "width": 1200,
+        "height": 1500,
+        "alt": "Woman in a black halter sports bra and leggings leaning against a grey concrete wall",
+        "credit": {
+          "photographer": "Dane Wetton",
+          "url": "https://unsplash.com/photos/HjTCXf1dsVQ"
+        }
+      },
+      {
+        "file": "women-tops/women-tops-04.jpg",
+        "width": 1200,
+        "height": 1500,
+        "alt": "Woman seated on a pale studio floor in a black fitted long-sleeve top and leggings",
+        "credit": {
+          "photographer": "Raamin ka",
+          "url": "https://unsplash.com/photos/NZ4EdGU8ENA"
+        }
+      },
+      {
+        "file": "women-tops/women-tops-05.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman in a dusty rose sports bra and matching leggings beside a window in a raw concrete space",
+        "credit": {
+          "photographer": "Julia Rekamie",
+          "url": "https://unsplash.com/photos/Z72YujnOrlY"
+        }
+      },
+      {
+        "file": "women-tops/women-tops-06.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman in a plum cropped long-sleeve top with a cut-out detail and black leggings on a white background",
+        "credit": {
+          "photographer": "SKG Photography",
+          "url": "https://unsplash.com/photos/wqni0oE5WSs"
+        }
+      }
+    ],
+    "women-bottoms": [
+      {
+        "file": "women-bottoms/women-bottoms-01.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman in a sage green sports bra and leggings holding a rolled yoga mat in a bright room",
+        "credit": {
+          "photographer": "Look Studio",
+          "url": "https://unsplash.com/photos/1Bb2eBSNErE"
+        }
+      },
+      {
+        "file": "women-bottoms/women-bottoms-02.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman in a white cropped top and olive wide-leg pants standing against a neutral wall",
+        "credit": {
+          "photographer": "Laura Oliveira",
+          "url": "https://unsplash.com/photos/moEtNGG8tM4"
+        }
+      },
+      {
+        "file": "women-bottoms/women-bottoms-03.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Beige drawstring jogger sweatpants with black sneakers on a white background",
+        "credit": {
+          "photographer": "engin akyurt",
+          "url": "https://unsplash.com/photos/UG044CyoTM0"
+        }
+      },
+      {
+        "file": "women-bottoms/women-bottoms-04.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman in a white blouse and cream wide-leg trousers leaning on a railing by the sea",
+        "credit": {
+          "photographer": "Anna Keibalo",
+          "url": "https://unsplash.com/photos/jqY6zmQbZpA"
+        }
+      },
+      {
+        "file": "women-bottoms/women-bottoms-05.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman in a white tank top and light grey joggers sitting on a stone wall by the sea",
+        "credit": {
+          "photographer": "Jairo Gonzalez",
+          "url": "https://unsplash.com/photos/ZwC09CEhstQ"
+        }
+      },
+      {
+        "file": "women-bottoms/women-bottoms-06.jpg",
+        "width": 1200,
+        "height": 1500,
+        "alt": "Woman in a black sports bra and black biker shorts holding a beige jacket against a grey studio backdrop",
+        "credit": {
+          "photographer": "semen zhuravlev",
+          "url": "https://unsplash.com/photos/u01nCsJovl8"
+        }
+      }
+    ],
+    "outerwear": [
+      {
+        "file": "outerwear/outerwear-01.jpg",
+        "width": 1200,
+        "height": 1903,
+        "alt": "Woman in a grey zip-up hoodie against a dark stone wall",
+        "credit": {
+          "photographer": "Prince Oamil",
+          "url": "https://unsplash.com/photos/wX5gcx0D1kk"
+        }
+      },
+      {
+        "file": "outerwear/outerwear-02.jpg",
+        "width": 1200,
+        "height": 1895,
+        "alt": "Woman in a light grey hoodie and black biker shorts against a dark studio backdrop",
+        "credit": {
+          "photographer": "Mediamodifier",
+          "url": "https://unsplash.com/photos/Cglj4LP4GTQ"
+        }
+      },
+      {
+        "file": "outerwear/outerwear-03.jpg",
+        "width": 1200,
+        "height": 1801,
+        "alt": "Woman walking outdoors in a grey fleece half-zip pullover and dark leggings",
+        "credit": {
+          "photographer": "Rydale Clothing",
+          "url": "https://unsplash.com/photos/T7vd6sqJ0lg"
+        }
+      },
+      {
+        "file": "outerwear/outerwear-04.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Smiling woman in a cream half-zip sweatshirt on a mountain road",
+        "credit": {
+          "photographer": "Damir Semirkhanov",
+          "url": "https://unsplash.com/photos/xlqBJcRLQt8"
+        }
+      },
+      {
+        "file": "outerwear/outerwear-05.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman in a sage grey fitted zip jacket looking toward snow-capped mountains",
+        "credit": {
+          "photographer": "Ninni Mastrorilli",
+          "url": "https://unsplash.com/photos/SsKUJvsy2ic"
+        }
+      }
+    ],
+    "men-tops": [
+      {
+        "file": "men-tops/men-tops-01.jpg",
+        "width": 1200,
+        "height": 1801,
+        "alt": "Man in a black t-shirt and black trousers leaning against a cream painted brick wall",
+        "credit": {
+          "photographer": "Mitchell Luo",
+          "url": "https://unsplash.com/photos/0Gzt8_LjuEY"
+        }
+      },
+      {
+        "file": "men-tops/men-tops-02.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Man in a white t-shirt leaning against a chain-link fence at golden hour",
+        "credit": {
+          "photographer": "Yauheni Burak",
+          "url": "https://unsplash.com/photos/qBfuCEJaqUk"
+        }
+      },
+      {
+        "file": "men-tops/men-tops-03.jpg",
+        "width": 1200,
+        "height": 1500,
+        "alt": "Smiling man in an olive quarter-zip long-sleeve top outdoors among autumn trees",
+        "credit": {
+          "photographer": "Joseph Antigua",
+          "url": "https://unsplash.com/photos/BrW0YeCb-zg"
+        }
+      },
+      {
+        "file": "men-tops/men-tops-04.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Man in a black tank top covering his face with his hands against a grey background",
+        "credit": {
+          "photographer": "Karsten Winegeart",
+          "url": "https://unsplash.com/photos/Km7V9bJOVms"
+        }
+      }
+    ],
+    "men-bottoms": [
+      {
+        "file": "men-bottoms/men-bottoms-01.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Man running in a white t-shirt and black shorts past a historic building",
+        "credit": {
+          "photographer": "Florian Kurrasch",
+          "url": "https://unsplash.com/photos/HyivyCRdz14"
+        }
+      },
+      {
+        "file": "men-bottoms/men-bottoms-02.jpg",
+        "width": 1200,
+        "height": 1500,
+        "alt": "Man in a grey hoodie and matching sweatpants standing on a blue tennis court",
+        "credit": {
+          "photographer": "sadiq abdulmalik",
+          "url": "https://unsplash.com/photos/lANnItWt9mo"
+        }
+      },
+      {
+        "file": "men-bottoms/men-bottoms-03.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Man in a cream fleece jacket and grey sweatpants on a paved walkway",
+        "credit": {
+          "photographer": "Stefan Vibes",
+          "url": "https://unsplash.com/photos/8O-sdfFRBOw"
+        }
+      },
+      {
+        "file": "men-bottoms/men-bottoms-04.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Man in a black t-shirt and black training shorts mid-stride against a grey wall",
+        "credit": {
+          "photographer": "Salvador Gómez Arellano",
+          "url": "https://unsplash.com/photos/GDWqkgOAvZM"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "file": "accessories/accessories-01.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Two rolled yoga mats in terracotta and olive standing in a shaft of window light",
+        "credit": {
+          "photographer": "Tuaans",
+          "url": "https://unsplash.com/photos/YmaOkRjoBVc"
+        }
+      },
+      {
+        "file": "accessories/accessories-02.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Matte sage green insulated water bottle on a white table",
+        "credit": {
+          "photographer": "Joan Tran",
+          "url": "https://unsplash.com/photos/reEySFadyJQ"
+        }
+      },
+      {
+        "file": "accessories/accessories-03.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Kraft paper tote bag against a pale blue-grey background",
+        "credit": {
+          "photographer": "Kelly Sikkema",
+          "url": "https://unsplash.com/photos/1Pgq9ZpIatI"
+        }
+      },
+      {
+        "file": "accessories/accessories-04.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "White towels folded over a towel rack against a white wall",
+        "credit": {
+          "photographer": "Paul Hanaoka",
+          "url": "https://unsplash.com/photos/OqN9DJ6LZ4w"
+        }
+      },
+      {
+        "file": "accessories/accessories-05.jpg",
+        "width": 1200,
+        "height": 1500,
+        "alt": "Legs in striped crew socks holding white sneakers against a beige background",
+        "credit": {
+          "photographer": "Noah Buscher",
+          "url": "https://unsplash.com/photos/I45NPxRDLfU"
+        }
+      }
+    ],
+    "hero": [
+      {
+        "file": "hero/hero-01.jpg",
+        "width": 1920,
+        "height": 1281,
+        "alt": "Woman in cobra pose on a yoga mat in a calm minimal studio with pendant lamps",
+        "credit": {
+          "photographer": "Anna Rosar",
+          "url": "https://unsplash.com/photos/QjiPFLOIws0"
+        }
+      },
+      {
+        "file": "hero/hero-02.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "Woman meditating in a sage green set on a cork yoga mat in a bright room with large windows",
+        "credit": {
+          "photographer": "Look Studio",
+          "url": "https://unsplash.com/photos/5KjeMlYtJ6g"
+        }
+      },
+      {
+        "file": "hero/hero-03.jpg",
+        "width": 1920,
+        "height": 1280,
+        "alt": "Woman in black activewear in a low lunge before large industrial windows",
+        "credit": {
+          "photographer": "Dmitriy Frantsev",
+          "url": "https://unsplash.com/photos/SIqmq_6726Y"
+        }
+      }
+    ],
+    "editorial": [
+      {
+        "file": "editorial/editorial-01.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman in a teal sports bra and black leggings kneeling on a pale blue mat against a concrete wall",
+        "credit": {
+          "photographer": "Tim Chow",
+          "url": "https://unsplash.com/photos/pa_McjjynOA"
+        }
+      },
+      {
+        "file": "editorial/editorial-02.jpg",
+        "width": 1920,
+        "height": 1440,
+        "alt": "Empty minimal studio with three round windows, black yoga mats and plants",
+        "credit": {
+          "photographer": "Clearcut Derby",
+          "url": "https://unsplash.com/photos/tOeo4_ra6oc"
+        }
+      },
+      {
+        "file": "editorial/editorial-03.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Marble arch sculpture with a glass sphere on a soft beige background",
+        "credit": {
+          "photographer": "Karolina Grabowska",
+          "url": "https://unsplash.com/photos/DVm4PXmeR6Y"
+        }
+      },
+      {
+        "file": "editorial/editorial-04.jpg",
+        "width": 1200,
+        "height": 1800,
+        "alt": "Woman running on a grassy hillside in golden hour light",
+        "credit": {
+          "photographer": "Venti Views",
+          "url": "https://unsplash.com/photos/H9xlJ23Vx8U"
+        }
+      },
+      {
+        "file": "editorial/editorial-05.jpg",
+        "width": 1920,
+        "height": 1536,
+        "alt": "Woman in black activewear sitting cross-legged on a mat on a wooden floor against a grey wall",
+        "credit": {
+          "photographer": "Dane Wetton",
+          "url": "https://unsplash.com/photos/t1NEMSm1rgI"
+        }
+      }
+    ]
+  }
+}

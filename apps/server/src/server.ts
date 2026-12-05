@@ -3,9 +3,14 @@ import { env } from "./config/env.js";
 import { connectMongo, disconnectMongo } from "./lib/db.js";
 import { logger } from "./lib/logger.js";
 import { connectRedis, disconnectRedis } from "./lib/redis.js";
+import { initModels } from "./models/index.js";
+import { seedIfEmpty } from "./seed/seed.js";
 
 await connectMongo();
 await connectRedis();
+await initModels();
+
+if (env.SEED_ON_EMPTY && (await seedIfEmpty())) logger.info("empty database seeded with demo data");
 
 const server = createApp().listen(env.PORT, () => {
   logger.info({ port: env.PORT, env: env.NODE_ENV }, "api listening");

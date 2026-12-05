@@ -5,6 +5,22 @@ name: ojas
 # Hot-reload dev stack:
 #   docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
 
+x-api-env: &api-env
+  NODE_ENV: production
+  LOG_LEVEL: info
+  MONGO_URI: mongodb://mongo:27017/ojas?replicaSet=rs0
+  REDIS_URL: redis://redis:6379
+  # Local-demo defaults. Set real secrets in .env for anything public.
+  JWT_ACCESS_SECRET: ${JWT_ACCESS_SECRET:-dev-access-secret-change-me-please}
+  JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:-dev-refresh-secret-change-me-please}
+  # Leave Razorpay keys empty to use the built-in test gateway.
+  RAZORPAY_KEY_ID: ${RAZORPAY_KEY_ID:-}
+  RAZORPAY_KEY_SECRET: ${RAZORPAY_KEY_SECRET:-}
+  RAZORPAY_WEBHOOK_SECRET: ${RAZORPAY_WEBHOOK_SECRET:-}
+  RESERVATION_MINUTES: ${RESERVATION_MINUTES:-10}
+  # Multiplies every rate limit (raise it when running the e2e suite repeatedly).
+  RATE_LIMIT_MULTIPLIER: ${RATE_LIMIT_MULTIPLIER:-1}
+
 services:
   mongo:
     image: mongo:7.0
@@ -43,12 +59,11 @@ services:
       context: ./apps/server
       target: prod
     environment:
-      NODE_ENV: production
+      <<: *api-env
       PORT: "4000"
-      LOG_LEVEL: info
-      MONGO_URI: mongodb://mongo:27017/ojas?replicaSet=rs0
-      REDIS_URL: redis://redis:6379
       CORS_ORIGIN: http://localhost:${CLIENT_PORT:-8080}
+      # Populate an empty database with demo products, drops and accounts on first boot.
+      SEED_ON_EMPTY: "true"
     ports:
       - "127.0.0.1:${API_PORT:-4000}:4000"
     depends_on:
@@ -65,7 +80,20 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
-      start_period: 10s
+      start_period: 30s
+    restart: unless-stopped
+
+  # Releases stock held by orders whose payment window expired.
+  worker:
+    build:
+      context: ./apps/server
+      target: prod
+    command: ["node", "dist/worker.js"]
+    environment:
+      <<: *api-env
+    depends_on:
+      server:
+        condition: service_healthy
     restart: unless-stopped
 
   client:

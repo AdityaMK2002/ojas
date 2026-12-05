@@ -47,6 +47,10 @@
   button {
     cursor: pointer;
   }
+  /* Cormorant's default figures are old-style; use lining ones for prices, counters and stats. */
+  .font-serif {
+    font-variant-numeric: lining-nums;
+  }
 }
 
 /* Small uppercase UI text: nav, labels, buttons, prices' captions */
